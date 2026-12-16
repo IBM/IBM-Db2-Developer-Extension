@@ -9,7 +9,6 @@ Download the verification package containing:
 - `db2-for-luw-1.2.1.vsix.cosign.sig` - Digital signature  
 - `PRD0015359key.pem.pub.key` - Public key for verification  
 - `PRD0015359key.pem.cer` - X.509 certificate  
-- `PRD0015359key.pem.chain` - Certificate chain  
 
 > **Important:** After downloading, open your terminal or PowerShell and **change directory (`cd`) to the folder path where these files are downloaded** before running any verification commands.
 
@@ -91,21 +90,6 @@ Verified OK
 ```
 
 ✅ **Success!** The extension is verified and safe to install.
-
-## Optional: Verify Certificate Chain
-
-Verify the IBM certificate chain using OpenSSL:
-
-```bash
-openssl verify -CAfile PRD0015359key.pem.chain PRD0015359key.pem.cer
-```
-
-**Expected Output:**
-```
-PRD0015359key.pem.cer: OK
-```
-
-Once installed, you can use OpenSSL to verify the certificate chain for IBM Db2 Developer Extension.
 
 ## Certificate Information
 
